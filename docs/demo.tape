@@ -1,16 +1,16 @@
-# GWS CLI — YouTube Short Demo (FAST iteration mode)
-# Run: vhs demo.tape
+# GWS CLI — README Demo
+# Run: vhs docs/demo.tape
 #
 # All cosmetic sleeps minimized. API sleeps kept for responses.
 # Single line commands for reliability.
 
-Output demo.mp4
-Output demo.gif
+Output docs/demo.mp4
+Output docs/demo.gif
 
 Set Shell "bash"
-Set FontSize 22
-Set Width 1080
-Set Height 1920
+Set FontSize 18
+Set Width 800
+Set Height 500
 Set TypingSpeed 1ms
 Set Padding 30
 Set LineHeight 1.3
